@@ -26,6 +26,7 @@ A 2D side-scrolling platformer and physics sandbox built with **Python**, **Pyga
 
 ##Screenshots
 
-![image alt](https://github.com/axmirt33-hash/2d-platformer/blob/b1de09f9c91b126b02c838859b927c2a52dcf1af/Screenshot%202026-12-12%20224503.png)
-![image alt](https://github.com/axmirt33-hash/2d-platformer/blob/601d3db5fbb0e3be598634a4cd11bd2625032934/Screenshot%202026-12-14%20171222.png)
 
+![image alt](https://github.com/axmirt33-hash/2d-platformer/blob/601d3db5fbb0e3be598634a4cd11bd2625032934/Screenshot%202026-12-14%20171222.png)
+![image alt](https://github.com/axmirt33-hash/2d-platformer/blob/ed5cc7ea831bdf8e5fc5de3c4ac0d0063dcd2c18/Screenshot%202026-12-14%20171235.png)
+![image alt](https://github.com/axmirt33-hash/2d-platformer/blob/ed5cc7ea831bdf8e5fc5de3c4ac0d0063dcd2c18/Screenshot%202026-12-14%20171311.png)
