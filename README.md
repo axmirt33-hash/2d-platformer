@@ -23,5 +23,5 @@ A 2D side-scrolling platformer and physics sandbox built with **Python**, **Pyga
 1. Make sure you have Python and `pygame` installed:
    ```bash
    pip install pygame
-   <img width="608" height="440" alt="Screenshot 2026-12-12 224503" src="https://github.com/user-attachments/assets/cb7b3369-2fd8-45bb-8ec4-540b5ead8dd3" />
+
 
