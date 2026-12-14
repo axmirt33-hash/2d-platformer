@@ -24,4 +24,7 @@ A 2D side-scrolling platformer and physics sandbox built with **Python**, **Pyga
    ```bash
    pip install pygame
 
+##Screenshots
+
+![image alt](https://github.com/axmirt33-hash/2d-platformer/blob/b1de09f9c91b126b02c838859b927c2a52dcf1af/Screenshot%202026-12-12%20224503.png)
 
