@@ -1,3 +1,0 @@
-make the eye see the player
-big sword
-slash animations
